@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL ENFIELD</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, black, red);
+            transition: background 0.8s;
+        }
+        h1 {
+            font-size: 5vw;
+            text-align: center;
+            color: bisque;
+            margin-top: 20px;
+            animation: fadeIn 2s ease-in-out;
+        }
+        .box {
+            width: 80%;
+            max-width: 600px;
+            background-color: white;
+            padding: 20px;
+            margin: 30px auto;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+            background: linear-gradient(to left,gold,#ffff80);
+        }
+        .box:hover {
+            transform: scale(1.05);
+        }
+        p {
+            font-size: 1.5rem;
+            color: purple;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            font-size: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #2e7d32;
+            transform: scale(1.1);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 768px) {
+            
+            h1 {
+                font-size: 8vw;
+            }
+            .box {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1><u><i>Royal Enfield</i></u></h1>
+    <div class="box">
+        <p>Royal Enfield is one of the oldest motorcycle brands, founded in United Kingdom and now based in Chennai. It is famous for its classic design, strong build, and unique engine sound. Popular bikes like the Royal Enfield Classic 350 are widely loved for comfort and long rides.
+</p>
+        
+    </div>
+    <div class="box">
+        <p style="font-size: 50px; font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;">FOR BOOKING</p>
+        <button>Click Me</button>
+    </div>
+    
+</body>
+</html>
